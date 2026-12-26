@@ -1,0 +1,13 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: pi-example-web
+    restart: unless-stopped
+    ports:
+      - "8088:80"
+    networks:
+      - pi_net
+
+networks:
+  pi_net:
+    external: true

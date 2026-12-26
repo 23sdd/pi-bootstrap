@@ -1,0 +1,14 @@
+# Environment secrets and local overrides
+.env
+*.local
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Runtime logs
+*.log

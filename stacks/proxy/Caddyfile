@@ -1,0 +1,19 @@
+{
+	email {$PROXY_EMAIL}
+}
+
+# Example reverse proxy routing for services on the shared pi_net Docker network.
+# Replace {$PROXY_DOMAIN} in .env with your real domain (or local hostname) to enable HTTPS.
+#
+# Subdomain routing example:
+# grafana.{$PROXY_DOMAIN} {
+# 	reverse_proxy pi-grafana:3000
+# }
+#
+# uptime.{$PROXY_DOMAIN} {
+# 	reverse_proxy pi-uptime-kuma:3001
+# }
+
+{$PROXY_DOMAIN} {
+	respond "pi-bootstrap proxy is running" 200
+}
